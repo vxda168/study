@@ -1,0 +1,23 @@
+# WorkBuddy local data
+.workbuddy/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+
+# Dependencies and build output
+node_modules/
+dist/
+build/
+target/
+
+# Logs and local env
+*.log
+.env
+.env.*

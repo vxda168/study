@@ -1,0 +1,110 @@
+{
+  "meta": {
+    "title": "绿野丰农农业合作社",
+    "description": "绿野丰农农业专业合作社 - 绿色生态·品质为本·合作共赢。有机种植、生态养殖、农产品加工、乡村文旅于一体的现代化农业合作社。"
+  },
+  "logo": {
+    "icon": "禾",
+    "text": "绿野丰农"
+  },
+  "nav": ["首页", "关于我们", "农产品", "合作社动态", "核心团队", "联系我们"],
+  "navLinks": {
+    "首页": "#home",
+    "关于我们": "#about",
+    "农产品": "#products",
+    "合作社动态": "#news",
+    "核心团队": "#team",
+    "联系我们": "#contact"
+  },
+  "carousel": [
+    {
+      "title": "绿色生态农业",
+      "subtitle": "坚持有机种植，守护土地与健康",
+      "btnText": "了解我们",
+      "btnTarget": "#about",
+      "bg": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=1600&h=900&fit=crop"
+    },
+    {
+      "title": "从田间到餐桌",
+      "subtitle": "全程质量追溯，每一口都安心",
+      "btnText": "查看产品",
+      "btnTarget": "#products",
+      "bg": "https://images.unsplash.com/photo-1574323347407-f5e1ad6d0201?w=1600&h=900&fit=crop"
+    },
+    {
+      "title": "携手共赢未来",
+      "subtitle": "218户社员共同奋斗，助力乡村振兴",
+      "btnText": "加入我们",
+      "btnTarget": "#contact",
+      "bg": "https://images.unsplash.com/photo-1530124566582-a618bc2615dc?w=1600&h=900&fit=crop"
+    }
+  ],
+  "sections": {
+    "about": {
+      "eyebrow": "ABOUT US",
+      "title": "关于合作社",
+      "subtitle": "深耕绿色农业，共筑乡村振兴"
+    },
+    "products": {
+      "eyebrow": "OUR PRODUCTS",
+      "title": "优质农产品",
+      "subtitle": "从田间到餐桌，全程品质可追溯"
+    },
+    "news": {
+      "eyebrow": "LATEST NEWS",
+      "title": "合作社动态",
+      "subtitle": "记录每一次成长与收获"
+    },
+    "team": {
+      "eyebrow": "OUR TEAM",
+      "title": "核心团队",
+      "subtitle": "专业的人，做专业的事"
+    },
+    "contact": {
+      "eyebrow": "CONTACT US",
+      "title": "联系我们",
+      "subtitle": "期待与您携手，共创绿色未来"
+    }
+  },
+  "about": {
+    "paragraph2Prefix": "合作社秉持「",
+    "paragraph2Mid": "」的办社理念，依托安吉优越的自然生态条件，大力发展有机稻米、高山云雾茶、林下养殖等特色产业。通过",
+    "paragraph2Suffix": "户社员的共同努力，合作社已建立完善的产供销一体化体系，产品远销全国二十余个省市。",
+    "paragraph3": "我们始终坚持以品质求生存、以诚信谋发展，所有农产品均通过有机认证，建立从田间到餐桌的全链条质量追溯系统，让消费者买得放心、吃得安心。",
+    "honorIcon": "🏆"
+  },
+  "contact": {
+    "items": [
+      { "icon": "📍", "label": "合作社地址" },
+      { "icon": "📞", "label": "联系电话" },
+      { "icon": "✉", "label": "电子邮箱" }
+    ]
+  },
+  "social": {
+    "wechat": { "icon": "💬", "label": "微信" },
+    "douyin": { "icon": "🎬", "label": "抖音" },
+    "weibo": { "icon": "📢", "label": "微博" }
+  },
+  "footer": {
+    "slogan": "绿色生态 · 品质为本 · 合作共赢",
+    "copyright": "© 2026 绿野丰农农业专业合作社 版权所有",
+    "icp": "浙ICP备2026XXXXXX号",
+    "addressLabel": "合作社地址",
+    "phoneLabel": "联系电话"
+  },
+  "loading": {
+    "products": "正在加载产品数据...",
+    "news": "正在加载动态数据...",
+    "team": "正在加载团队数据...",
+    "cooperativeFail": "合作社信息加载失败",
+    "productsFail": "产品数据加载失败，请通过本地服务器访问",
+    "productsEmpty": "暂无该类别产品",
+    "newsFail": "动态数据加载失败",
+    "teamFail": "团队数据加载失败"
+  },
+  "backTop": "回到顶部",
+  "carouselAria": {
+    "prev": "上一张",
+    "next": "下一张"
+  }
+}
